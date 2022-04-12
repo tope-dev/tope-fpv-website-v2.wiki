@@ -24,7 +24,9 @@
 > [https://www.youtube.com/watch?v=wYWf2m_yzBQ&t=728s](url)
 2.  How to setup Sass Architecture (partials, maps, variables, etc.)
 > **29:20 - 58:45**   [https://www.youtube.com/watch?v=BEdCOvJ5RY4](url)
+
 > [https://www.learnhowtoprogram.com/user-interfaces/building-layouts-preprocessors/7-1-sass-architecture](url)
+
 > [https://kiranworkspace.com/sass-architecture/](url)
 
 
